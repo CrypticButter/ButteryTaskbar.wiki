@@ -1,3 +1,4 @@
+### Some Background
 In order to view the Buttery Taskbar, you must open the Start Menu. As you can no longer see the Start button, **the Windows key on your keyboard seems like the way forward.**
 
 With that in mind, you may be asking, 
@@ -27,4 +28,13 @@ With this mouse, you can bind various shortcuts to the programmable buttons (lik
 
 Another way to make your taskbar better is to **use a vertical, wide taskbar.** Because you only see it when the Start Menu is open, the taskbar width doesn't matter.
 
-If you want more details on how to make your taskbar better for convenience and productivity, read about the ***[4 Incredible Taskbar Customisation Tricks You Need to Know](https://crypticbutter.com/4-taskbar-customisation-tricks/).***
+## Add More Control with Third-Party Apps
+Sometimes the taskbar can magically reappear after being hidden, so Butter Taskbar re-hides it. However, you can [disable this functionality](https://github.com/CrypticButter/ButteryTaskbar/wiki/Application-Settings) if you wish to using something such as [Taskbar Hider by IT Samples](http://www.itsamples.com/taskbar-hider.html), which allows you to hide/show the taskbar with a keyboard shortcut.
+
+In my experience with that app, though, only the Ctrl + Shift shortcuts work—just so you know!
+
+Moreover, [7+ Taskbar Tweaker](https://rammichael.com/7-taskbar-tweaker) is fine, feature-packed application offering control over the taskbar. I've written about it [here](https://crypticbutter.com/4-taskbar-customisation-tricks/#taskbar-customisation-trick-2).
+
+---
+
+**If you want more details on how to make your taskbar better for convenience and productivity, read about the *[4 Incredible Taskbar Customisation Tricks You Need to Know](https://crypticbutter.com/4-taskbar-customisation-tricks/).***

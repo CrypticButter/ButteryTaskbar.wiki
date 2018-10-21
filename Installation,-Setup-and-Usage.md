@@ -21,4 +21,11 @@ The application can be accessed by its icon in the notification area of the task
 
 Next, **view [this guide](https://github.com/CrypticButter/ButteryTaskbar/wiki/Application-Settings),** so you can get an understanding of what the different settings do and why you'll want to use them.
 
+### I've lost the application!
+If the application isn't running (perhaps you've disable the auto-startup feature), search Windows for "Buttery Taskbar". This can be done in Windows 10 by pressing your Windows key, then subsequently typing your letters. Of course, if installed, you should see the *Buttery Taskbar* entry. Click that to run the application, hopefully causing the icon to appear in the tray.
+
+---
+
+Problems and feature requests can be reported in the [issues tab](https://github.com/CrypticButter/ButteryTaskbar/issues).
+
 ***For further empowerment, [read the tips for making the most out of your Buttery Taskbar](https://github.com/CrypticButter/ButteryTaskbar/wiki/Tips-for-Making-the-Most-of-Your-Buttery-Taskbar).***

@@ -1,4 +1,4 @@
-### Cryptic Butter on the Web
+### Cryptic Butter on the Web:
 ***Blog: [CrypticButter.com](https://crypticbutter.com)***
 
 ***[Twitter](https://crypticbutter.com/twitter)***

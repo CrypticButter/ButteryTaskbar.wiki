@@ -19,6 +19,6 @@ The application can be accessed by its icon in the notification area of the task
 
 *(Just so you know, the icon consists of a yellow arrow and reads "Buttery Taskbar" when hovering your cursor over it.)*
 
-Next, **view [this guide](https://github.com/CrypticButter/ButteryTaskbar/wiki/Tips-for-Making-the-Most-of-Your-Buttery-Taskbar),** so you can get an understanding of what the different settings do and why you'll want to use them.
+Next, **view [this guide](https://github.com/CrypticButter/ButteryTaskbar/wiki/Application-Settings),** so you can get an understanding of what the different settings do and why you'll want to use them.
 
 ***For further empowerment, [read the tips for making the most out of your Buttery Taskbar](https://github.com/CrypticButter/ButteryTaskbar/wiki/Tips-for-Making-the-Most-of-Your-Buttery-Taskbar).***

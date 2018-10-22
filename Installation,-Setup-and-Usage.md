@@ -1,5 +1,5 @@
 ## Download and Install
-**Download the [latest release](https://github.com/CrypticButter/ButteryTaskbar/) of Buttery Taskbar (ButteryTaskbar-setup.exe) and run the executable file.**
+**Download the [latest release](https://github.com/CrypticButter/ButteryTaskbar/) of Buttery Taskbar and run the executable file. *Make sure to download ButteryTaskbar-setup.exe and not the source code***
 
 **Note:** If your anti-virus/anti-malware software (or SmartScreen, for that matter) complains about my application, tell it that **it's wrong.** (That is to say, allow Buttery Taskbar to install.) The application is not harmful or malicious. Furthermore, you can even view the source code and build the app yourself if you're that sceptical.
 
@@ -24,7 +24,7 @@ Next, **view [this guide](https://github.com/CrypticButter/ButteryTaskbar/wiki/A
 If you don't have [a mouse with programmable buttons](https://crypticbutter.com/best-mouse-for-programming-g502/), I recommend keeping one hand (preferably the right one) on your keyboard for executing shortcuts such as `alt` + `tab` or simply pressing the Windows key.
 
 ### I've lost the application!
-If the application isn't running (perhaps you've disable the auto-startup feature or pressed "Quit"), search Windows for "Buttery Taskbar". This can be done in Windows 10 by pressing your Windows key, then subsequently typing your letters. Of course, if installed, you should see the *Buttery Taskbar* entry. Click that to run the application, hopefully causing the icon to appear in the tray.
+If the application isn't running (perhaps you've disabled the auto-startup feature or pressed "Quit"), search Windows for "Buttery Taskbar". This can be done in Windows 10 by pressing your Windows key, then subsequently typing your letters. Of course, if installed, you should see the *Buttery Taskbar* entry. Click that to run the application, hopefully causing the icon to appear in the tray.
 
 ---
 

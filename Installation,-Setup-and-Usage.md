@@ -1,5 +1,5 @@
 ## Download and Install
-**Download the [latest release](https://github.com/CrypticButter/ButteryTaskbar/) of Buttery Taskbar and run the executable file. *Make sure to download ButteryTaskbar-setup.exe and not the source code!***
+**Download the [latest release](https://github.com/CrypticButter/ButteryTaskbar/releases) of Buttery Taskbar and run the executable file. *Make sure to download ButteryTaskbar-setup.exe and not the source code!***
 
 **Note:** If your anti-virus/anti-malware software (or SmartScreen, for that matter) complains about my application, tell it that **it's wrong.** (That is to say, allow Buttery Taskbar to install.) The application is not harmful or malicious. Furthermore, you can even view the source code and build the app yourself if you're that sceptical.
 

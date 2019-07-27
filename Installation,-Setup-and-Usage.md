@@ -9,6 +9,8 @@
 ![Go to taskbar settings to enable autohide](https://i.imgur.com/zSnFeA6m.jpg)
 ![Enable automatically hide the taskbar in desktop mode](https://i.imgur.com/MMVuYFjm.jpg)
 
+You may also want to consider putting some of your notification tray icons in the overflow/hidden menu (including the Buttery Taskbar icon) for easier access to the context menus. Sometimes it can be a bit fiddly trying to access them from the taskbar directly when using Buttery Taskbar
+
 ## Usage
 **You will need to use the Windows key to view the taskbar.**
 
